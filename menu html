@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>My restuarant</title>
+        <style>
+
+            /* TYPOGRAPHY - FONT, SIZE, WEIGHT, COLOUR FOR THE WHOLE PAGE */
+            body {
+                background-color: rgb(213, 241, 220);
+                color:white;
+                font_family: Calibri, Dubai;
+            }
+
+            /* TYPOGRAPHY + TEXT SHADOW - BIG BOLD TITLE WITH AN ORANGE SHADOW */
+            .hero-name{
+                font-size: 60px;
+                font-weight: bold;
+                color: rgb(255, 255, 255);
+                text-shadow: 3px 3px coral;
+            }
+
+            /* TYPOGRAPHY + TEXT DECORATION */
+            .label {
+                text-decoration: underline;
+                color: coral;
+            }
+
+             /* TEXT DECORATION- POWERS STAND OUT IN BOLD GREEN */
+            .power {
+                font-weight: bold;
+                color: rgb(255, 255, 255);
+            }
+
+             /* TEXT DECORATION - WEAKNESSES ARE CROSSED OUT */
+            .weakness {
+                color: rgb(255, 252, 252);
+            }
+
+             /* TRANSFORM - THE BADGE IS TILTED TO THE SIDE */
+            .badge{
+                font-size: 28px;
+                font-weight: bold;
+                color: coral;
+            }
+
+            /* typography - footer text */
+            . made-by {
+                color: rgb(255, 255, 255);
+                font style: italic;
+            }
+
+        </style>
+    </head>
+    <body>
+
+        <h1 class="hero-name">The Chow Shack</h1>
+<p class="tagline">food so nice, you buy it twice</p>
+
+        <h2 class="label"> Lunch and brunch/ Zvekudya kumasikati </h2>
+        <p class="POWERS">Injera</p>
+        <p class="POWERS">Maputi</p>
+        <h2 class="label">Dinner/Chikafu unodya kumanheru</h2>
+        <p class="weakness">Jollof rice and Egusi</p>
+        <p class="weakness">Sadza</p>
+        <p class="badge"> Designed by/ Yakagadzirwa na</p>
+
+        <p class="made-by">Bob</p>
+    </body>
+
+</html>
